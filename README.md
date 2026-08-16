@@ -17,9 +17,9 @@
 class Revonia:
     name       = "Revonia Mguni"
     email      = "revoniamguni@gmail.com"
-    passion    = ["Systems", "Websites", "Problem Solving through Technology"]
+    passion    = ["Systems", "Websites", "Problem Solving through Technology", "UI/UX Design"]
     interests  = ["Web Development", "Databases", "Software Systems"]
-    currently  = "Improving skills in programming & data handling"
+    currently  = "Upskilling and exploring different tools and languages"
     mindset    = "Always open to learning new tools and growing"
 ```
 
