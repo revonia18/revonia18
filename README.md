@@ -14,7 +14,7 @@
 
 I'm **Revonia**, a second-year **BCom Information Systems** student at the **University of the Western Cape (UWC)** focused on UI/UX design, frontend development, and digital marketing. I enjoy turning ideas into clean, user-friendly digital experiences—and using content, visuals, and storytelling to help brands actually connect with their audience.
 
-A lot of my energy goes into social media content creation, campaign planning, and brand consistency across Figma and Canva, backed by hands-on work with HTML, CSS, JavaScript, SQL, and Tina4.
+A lot of my energy goes into social media content creation, campaign planning, and brand consistency across Figma and Canva, backed by hands-on work with HTML, CSS, JavaScript, SQL, Python and Tina4.
 
 ---
 
