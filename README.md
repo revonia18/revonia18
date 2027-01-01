@@ -20,10 +20,10 @@ A lot of my energy goes into social media content creation, campaign planning, a
 
 ##  What I Do
 
-* **UI/UX Design:** Figma, Canva, user flows, wireframing & responsive interfaces
-* **Frontend Dev:** HTML5, CSS3, JavaScript, PHP & Tina4
-* **Digital Marketing:** Social media content, brand consistency & campaign storytelling
-* **Databases & Systems:** Oracle SQL, databases & systems analysis
+- **UI/UX Design:** Figma, Canva, user flows, wireframing & responsive interfaces
+- **Frontend Dev:** HTML5, CSS3, JavaScript, PHP & Tina4
+- **Digital Marketing:** Social media content, brand consistency & campaign storytelling
+- **Databases & Systems:** Oracle SQL, databases & systems analysis
 
 ---
 
@@ -44,6 +44,12 @@ A lot of my energy goes into social media content creation, campaign planning, a
       <img src="https://img.shields.io/badge/CSS3-0d0d0d?style=flat-square&logo=css3&logoColor=ff69b4" />
       <img src="https://img.shields.io/badge/JavaScript-0d0d0d?style=flat-square&logo=javascript&logoColor=ff69b4" />
       <img src="https://img.shields.io/badge/PHP-0d0d0d?style=flat-square&logo=php&logoColor=ff69b4" />
+    </td>
+  </tr>
+  <tr>
+    <td align="right"><b>Languages</b></td>
+    <td>
+      <img src="https://img.shields.io/badge/Python-0d0d0d?style=flat-square&logo=python&logoColor=ff69b4" />
     </td>
   </tr>
   <tr>
@@ -70,15 +76,5 @@ A lot of my energy goes into social media content creation, campaign planning, a
 
 <a href="https://www.linkedin.com/in/revoniamguni/">
   <img src="https://img.shields.io/badge/LinkedIn-0d0d0d?style=for-the-badge&logo=linkedin&logoColor=ff69b4" />
-</a>
-<a href="https://github.com/revoniamguni">
-  <img src="https://img.shields.io/badge/GitHub-0d0d0d?style=for-the-badge&logo=github&logoColor=ff69b4" />
-</a>
-<a href="mailto:revoniamthombeni@gmail.com">
-  <img src="https://img.shields.io/badge/Gmail-0d0d0d?style=for-the-badge&logo=gmail&logoColor=ff69b4" />
-</a>
-
-</div>
-
 
 
