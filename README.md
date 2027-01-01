@@ -1,16 +1,10 @@
 <div align="center">
 
-<!-- Header Banner -->
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:3a0d24,100:e64598&height=200&section=header&text=Hey%2C%20I'm%20Revonia!&fontSize=48&fontColor=ffd6ea&animation=fadeIn&fontAlignY=38&desc=BCom%20Information%20Systems%20%40%20UWC%20%7C%20UI%2FUX%20%E2%80%A2%20Frontend%20%E2%80%A2%20Digital%20Marketing&descAlignY=58&descAlign=50" width="100%" />
-
-> *"Dedicate your hearts"*
+# Hey, I'm Revonia!
+**BCom Information Systems Student | UI/UX Design, Frontend Development & Digital Marketing**
 
 <br/>
 
-<!-- Profile Stats Bar -->
-<img src="https://img.shields.io/github/stars/revoniamguni?style=for-the-badge&color=0d0d0d&labelColor=8a2356&logo=github&logoColor=ffd6ea&label=STARS" />
-<img src="https://img.shields.io/github/followers/revoniamguni?style=for-the-badge&color=0d0d0d&labelColor=8a2356&logo=github&logoColor=ffd6ea&label=FOLLOWERS" />
-<img src="https://img.shields.io/badge/UWC-Information%20Systems-0d0d0d?style=for-the-badge&labelColor=8a2356" />
 
 </div>
 
@@ -18,15 +12,13 @@
 
 ##  Know About Me
 
-### Hey there!
+I'm **Revonia**, a second-year **BCom Information Systems** student at the **University of the Western Cape (UWC)** focused on UI/UX design, frontend development, and digital marketing. I enjoy turning ideas into clean, user-friendly digital experiences—and using content, visuals, and storytelling to help brands actually connect with their audience.
 
-I'm **Revonia**, a second-year **BCom Information Systems** student at the **University of the Western Cape (UWC)**. I design interfaces, build frontend web experiences, and explore **digital marketing & branding**.
-
-I love bridging technology, aesthetic design, and user-centered creativity—using content, visuals, and storytelling to help brands actually connect with their audience.
+A lot of my energy goes into social media content creation, campaign planning, and brand consistency across Figma and Canva, backed by hands-on work with HTML, CSS, JavaScript, SQL, and Tina4.
 
 ---
 
-## 🕸️ What I Do
+##  What I Do
 
 * **UI/UX Design:** Figma, Canva, user flows, wireframing & responsive interfaces
 * **Frontend Dev:** HTML5, CSS3, JavaScript, PHP & Tina4
@@ -76,19 +68,15 @@ I love bridging technology, aesthetic design, and user-centered creativity—usi
 
 ##  Connect
 
-<a href="https://www.linkedin.com/in/YOUR-LINKEDIN-HANDLE">
+<a href="https://www.linkedin.com/in/revoniamguni/">
   <img src="https://img.shields.io/badge/LinkedIn-0d0d0d?style=for-the-badge&logo=linkedin&logoColor=ff69b4" />
 </a>
 <a href="https://github.com/revoniamguni">
   <img src="https://img.shields.io/badge/GitHub-0d0d0d?style=for-the-badge&logo=github&logoColor=ff69b4" />
 </a>
-<a href="mailto:revoniamguni@gmail.com">
+<a href="mailto:revoniamthombeni@gmail.com">
   <img src="https://img.shields.io/badge/Gmail-0d0d0d?style=for-the-badge&logo=gmail&logoColor=ff69b4" />
 </a>
-
-<br/><br/>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:0d0d0d,50:3a0d24,100:e64598&height=90&section=footer" width="100%" />
 
 </div>
 
